@@ -56,6 +56,7 @@
 | 基于 RuoYi-App 二次修改使用 Uniapp + Vue3     | https://gitee.com/wangying110166/ruo-yi-uni-app-plus                    |
 | 基于 RuoYi-App 对接 Plus 后端               | https://gitee.com/FnTop/RuoYi-App-Plus                                  |
 | 基于 vben(ant-design-vue) 前端项目          | https://gitee.com/dapppp/ruoyi-plus-vben                                |
+| 基于 vben5 改写、使用 antdv-next 的前端项目（RuoYi-Plus-Antdv） | https://gitee.com/sighxxy/ruo-yi-plus-antdv |
 | 基于 RuoYi-Vue-Plus 与 vben5 的一站式大数据分析系统 | https://gitee.com/DataVerge/data-verge-web                              |
 | 集成 GoView 版本                          | https://gitee.com/kdwqjwgqxx/RuoYi-Vue-Plus-GoView                      |
 | 基于 warm-flow 参考 Plus 书写工作流应用          | https://gitee.com/iyhk_0/smart-flow                                     |
