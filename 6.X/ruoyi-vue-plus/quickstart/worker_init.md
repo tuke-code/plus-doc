@@ -77,6 +77,7 @@ https://warm-flow.dromara.org/master/advanced/variableStategy.html
 // #{@deptService.getLeader1(#handler1)}
 @Service
 // @Service("ssssss") // 重命名成自己喜欢的名字 方便书写查找 #{@ssssss.getLeader()}
+@FlowExpressionBean
 public class DeptService {
     
     // 获取部门领导
@@ -152,4 +153,14 @@ public class DeptService {
 用于业务模块与工作流模块交互，避免直接依赖工作流模块。
 
 ![输入图片说明](https://foruda.gitee.com/images/1737531677878180377/85899f22_1766278.png "屏幕截图")
+
+## 定时启动与事件等待
+
+Warm-Flow 2.x 支持定时启动和事件等待。流程设计器中可配置定时启动节点，或在流程执行中配置定时事件等待。定时启动会按节点配置创建流程实例，事件等待则会在到期或满足事件条件后继续当前流程。请结合项目中的流程定义示例和 Warm-Flow 文档配置触发策略。
+
+定时运行由工作流引擎扫描器执行，配置 `warm-flow.timer-enabled=false` 时不会自动触发。工作流监控菜单下的“定时任务”页面可查询等待记录、查看详情和状态汇总，也可手动补发定时启动任务。手动补发只额外创建一次流程实例，不会改变原任务的下次触发时间。
+
+事件等待记录进入 `DEAD` 状态后，可在该页面恢复。恢复会将重试次数清零，并从当前时间重新计算定时事件的排期。定时启动任务不能通过该恢复操作恢复，需要重新发布流程定义，或挂起后重新激活。已取消的记录不可恢复。
+
+项目后端示例位于 `ruoyi-modules/ruoyi-workflow` 的 `demo` 包，可参考 `DemoTimerInspectHandler` 查看定时启动监听器如何取得新建实例并关联业务数据。业务接入时应按自身流程编码过滤事件，并确保处理器不会吞掉其他流程的引擎事件。
 

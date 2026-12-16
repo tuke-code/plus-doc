@@ -26,8 +26,8 @@
 | Redis         | >= 6.x      | 框架大量使用新特性 [win redis 下载地址](https://github.com/zkteco-home/redis-windows) |
 | MinIO         | 按需          | 可用 RustFS 替代（新方案需谨慎）                                                     |
 | Maven         | >= 3.8.x    | 构建工具                                                                     |
-| Node.js       | >= 20.19.0  | 前端工程 `package.json` 已声明 engines 要求                                         |
-| pnpm          | >= 10.0.0   | 前端推荐包管理工具，使用 `pnpm install` 安装依赖                                      |
+| Node.js       | `^22.12.0`、`^24.0.0` 或 `>=26.0.0` | 与 Vue 前端 `package.json` 的 engines 要求一致 |
+| pnpm          | >= 10.0.0   | 当前前端锁定包管理器为 pnpm 10，使用 `pnpm install` 安装依赖                          |
 | IntelliJ IDEA | 见下方         | 有版本避坑说明                                                                  |
 
 
